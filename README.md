@@ -48,7 +48,7 @@ Future Improvements
 
 Author
 
-Created by [Anget Treesa Jiju]
+Created by [Angel Treesa Jiju]
 
 License
 
